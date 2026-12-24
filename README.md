@@ -16,6 +16,7 @@ The system couples **autonomous LLM data preprocessing** with **Variational Quan
 - **Live Frontend Application:** [https://disease-detection-frontend-eqao.onrender.com/](https://disease-detection-frontend-eqao.onrender.com/)
 - **Live Backend API (Swagger):** [https://disease-detection-backend-asag.onrender.com/api/v1/docs](https://disease-detection-backend-asag.onrender.com/api/v1/docs)
 - **Default Clinical Demo Account:** `hqml@gmail.com` | **Password:** `12345678`
+### Demo YouTube Video: https://youtu.be/8UNLfF1eG6E?si=ZJd87zvaqw-Kskip
 
 > [!NOTE]  
 > The public demo is hosted on Render's free container tier (512MB RAM). High-qubit quantum simulation or simultaneous training runs should be executed locally using Docker Compose to prevent container memory limits.
